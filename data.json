@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-22 19:29:20",
+  "last_updated": "2026-12-23 08:56:17",
   "sources": [
     {
       "name": "Dept of Legal Affairs - Vacancy Circulars",
       "url": "https://legalaffairs.gov.in/vacancy-circulars",
-      "status": "ok",
-      "fetched_at": "2026-12-22T19:29:22.733354"
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.legalaffairs.gov.in', port=443): Read timed out. (read timeout=15)"
     },
     {
       "name": "Dept of Justice - Vacancy Positions",
       "url": "https://doj.gov.in/vacancy-position/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:29:25.097352"
+      "fetched_at": "2026-12-23T08:56:36.147727"
     },
     {
       "name": "UPSC Vacancy Circulars",
@@ -35,25 +35,25 @@
       "name": "NCLAT Recruitment",
       "url": "https://nclat.nic.in/recruitment",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:29:29.595649"
+      "fetched_at": "2026-12-23T08:56:41.493085"
     },
     {
       "name": "MCA Tribunal Member Portal",
       "url": "https://apptrbmembermca.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:29:36.748557"
+      "fetched_at": "2026-12-23T08:56:50.319591"
     },
     {
       "name": "ITAT",
       "url": "https://itat.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='itat.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='itat.gov.in', port=443) at 0x7fbbe2b88790>, 'Connection to itat.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='itat.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='itat.gov.in', port=443) at 0x7f12c3398d10>, 'Connection to itat.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "GSTAT Recruitment",
       "url": "https://dor.gov.in/gstat-recruitment",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:29:53.576797"
+      "fetched_at": "2026-12-23T08:57:07.396142"
     },
     {
       "name": "CERC Vacancies",
@@ -65,13 +65,13 @@
       "name": "CERC Vacancies (alt)",
       "url": "https://cercind.gov.in/vacancy.html",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:29:55.850504"
+      "fetched_at": "2026-12-23T08:57:10.223088"
     },
     {
       "name": "DRT Portal",
       "url": "https://drt.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:30:06.433663"
+      "fetched_at": "2026-12-23T08:57:24.024521"
     },
     {
       "name": "DRT/DRAT - Ministry of Finance",
@@ -83,31 +83,31 @@
       "name": "Railway Claims Tribunal",
       "url": "https://rct.indianrail.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='rct.indianrail.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rct.indianrail.gov.in', port=443) at 0x7fbbe2fe4390>, 'Connection to rct.indianrail.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='rct.indianrail.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rct.indianrail.gov.in', port=443) at 0x7f12c34f2dd0>, 'Connection to rct.indianrail.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Armed Forces Tribunal - Vacancies",
       "url": "https://aftdelhi.nic.in/index.php/vacancies",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='aftdelhi.nic.in', port=443): Max retries exceeded with url: /index.php/vacancies (Caused by ConnectTimeoutError(<HTTPSConnection(host='aftdelhi.nic.in', port=443) at 0x7fbbe28b9510>, 'Connection to aftdelhi.nic.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='aftdelhi.nic.in', port=443): Max retries exceeded with url: /index.php/vacancies (Caused by ConnectTimeoutError(<HTTPSConnection(host='aftdelhi.nic.in', port=443) at 0x7f12c34f2090>, 'Connection to aftdelhi.nic.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "APTEL",
       "url": "https://www.aptel.gov.in/en",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:30:40.882950"
+      "fetched_at": "2026-12-23T08:57:59.775548"
     },
     {
       "name": "TDSAT",
       "url": "https://tdsat.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:30:42.249473"
+      "fetched_at": "2026-12-23T08:58:01.621402"
     },
     {
       "name": "SAT Vacancy Circulars",
       "url": "https://satweb.sat.gov.in/vacancy-circular",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:30:44.057925"
+      "fetched_at": "2026-12-23T08:58:03.611022"
     },
     {
       "name": "NCDRC Careers",
@@ -119,25 +119,25 @@
       "name": "NHRC Vacancies",
       "url": "https://nhrc.nic.in/activities/vacancies-results",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:30:46.909751"
+      "fetched_at": "2026-12-23T08:58:07.089460"
     },
     {
       "name": "Lokpal",
       "url": "https://lokpal.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='lokpal.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='lokpal.gov.in', port=443) at 0x7fbbe28e3790>, 'Connection to lokpal.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='lokpal.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='lokpal.gov.in', port=443) at 0x7f12c37f3310>, 'Connection to lokpal.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Ministry of Consumer Affairs",
       "url": "https://consumeraffairs.nic.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='consumeraffairs.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='consumeraffairs.nic.in', port=443) at 0x7fbbe2922410>, 'Connection to consumeraffairs.nic.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='consumeraffairs.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='consumeraffairs.nic.in', port=443) at 0x7f12c368e710>, 'Connection to consumeraffairs.nic.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Central Information Commission",
       "url": "https://cic.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:18.689032"
+      "fetched_at": "2026-12-23T08:58:39.804834"
     },
     {
       "name": "Confonet - Consumer Commissions",
@@ -149,133 +149,133 @@
       "name": "NGT Job Openings",
       "url": "https://greentribunal.gov.in/public-notices/job-opening",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:21.044355"
+      "fetched_at": "2026-12-23T08:58:42.529673"
     },
     {
       "name": "NGT Homepage",
       "url": "https://greentribunal.gov.in",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:23.911085"
+      "fetched_at": "2026-12-23T08:58:45.900247"
     },
     {
       "name": "Central Administrative Tribunal",
       "url": "https://cgat.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:25.379215"
+      "fetched_at": "2026-12-23T08:58:47.826965"
     },
     {
       "name": "CAT CIS Portal",
       "url": "https://cis.cgat.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:27.495817"
+      "fetched_at": "2026-12-23T08:58:50.285149"
     },
     {
       "name": "CESTAT",
       "url": "https://cestat.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:29.173255"
+      "fetched_at": "2026-12-23T08:58:51.954783"
     },
     {
       "name": "CCI Appointments",
       "url": "https://www.cci.gov.in/legal-framwork/notifications/list/appointment-of-chairperson-and-members",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:30.466292"
+      "fetched_at": "2026-12-23T08:58:53.485277"
     },
     {
       "name": "IBBI Careers",
       "url": "https://ibbi.gov.in/home/career",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:31.633992"
+      "fetched_at": "2026-12-23T08:58:54.824322"
     },
     {
       "name": "IRDAI Careers",
       "url": "https://www.irdai.gov.in/careers",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:34.674803"
+      "fetched_at": "2026-12-23T08:58:57.789617"
     },
     {
       "name": "NFRA",
       "url": "https://nfra.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:36.138674"
+      "fetched_at": "2026-12-23T08:58:59.499286"
     },
     {
       "name": "PFRDA",
       "url": "https://www.pfrda.org.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:37.311160"
+      "fetched_at": "2026-12-23T08:59:01.307266"
     },
     {
       "name": "NALSA",
       "url": "https://nalsa.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:39.009390"
+      "fetched_at": "2026-12-23T08:59:03.307762"
     },
     {
       "name": "Law Commission of India",
       "url": "https://lawcommissionofindia.nic.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:41.196821"
+      "fetched_at": "2026-12-23T08:59:05.584435"
     },
     {
       "name": "SEBI Opportunities",
       "url": "https://www.sebi.gov.in/department/human-resources-department-37/opportunity.html",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:31:42.387305"
+      "fetched_at": "2026-12-23T08:59:07.769304"
     },
     {
       "name": "CGIT Labour Courts",
       "url": "https://cgit.labour.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='cgit.labour.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cgit.labour.gov.in', port=443) at 0x7fbbe2e99750>, 'Connection to cgit.labour.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='cgit.labour.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cgit.labour.gov.in', port=443) at 0x7f12c30471d0>, 'Connection to cgit.labour.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "DOJ Vacancy Positions",
       "url": "https://doj.gov.in/vacancy-positions-2/",
-      "status": "ok",
-      "fetched_at": "2026-12-22T19:32:00.144268"
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.doj.gov.in', port=443): Read timed out. (read timeout=15)"
     },
     {
       "name": "Supreme Court Recruitments",
       "url": "https://www.sci.gov.in/recruitments/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:32:01.595363"
+      "fetched_at": "2026-12-23T08:59:40.790717"
     },
     {
       "name": "Ministry of Labour",
       "url": "https://labour.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:32:03.497201"
+      "fetched_at": "2026-12-23T08:59:42.711210"
     },
     {
       "name": "Allahabad HC - Tribunal Vacancies",
       "url": "https://www.allahabadhighcourt.in/misc/tribunal_vacancy.html",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:32:04.928561"
+      "fetched_at": "2026-12-23T08:59:44.286014"
     },
     {
       "name": "Telangana HC",
       "url": "https://tshc.gov.in",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='tshc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='tshc.gov.in', port=443) at 0x7fbbe2e980d0>, 'Connection to tshc.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='tshc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='tshc.gov.in', port=443) at 0x7f12c37c7110>, 'Connection to tshc.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Madras HC",
       "url": "https://hcmadras.tn.gov.in/vacancy.php",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='hcmadras.tn.gov.in', port=443): Max retries exceeded with url: /vacancy.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='hcmadras.tn.gov.in', port=443) at 0x7fbbe2ea8550>, 'Connection to hcmadras.tn.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='hcmadras.tn.gov.in', port=443): Max retries exceeded with url: /vacancy.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='hcmadras.tn.gov.in', port=443) at 0x7f12c3376850>, 'Connection to hcmadras.tn.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Delhi HC",
       "url": "https://delhihighcourt.nic.in/web/job-openings",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:32:36.777510"
+      "fetched_at": "2026-12-23T09:00:16.603572"
     },
     {
       "name": "Gauhati HC",
       "url": "https://ghconline.gov.in",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='ghconline.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ghconline.gov.in', port=443) at 0x7fbbe2fde010>, 'Connection to ghconline.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='ghconline.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ghconline.gov.in', port=443) at 0x7f12c351f690>, 'Connection to ghconline.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Jharkhand HC",
@@ -287,13 +287,13 @@
       "name": "Bombay HC Recruitment",
       "url": "https://bombayhighcourt.nic.in/recruitment.php",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='bombayhighcourt.nic.in', port=443): Max retries exceeded with url: /recruitment.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='bombayhighcourt.nic.in', port=443) at 0x7fbbe296a950>, 'Connection to bombayhighcourt.nic.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='bombayhighcourt.nic.in', port=443): Max retries exceeded with url: /recruitment.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='bombayhighcourt.nic.in', port=443) at 0x7f12c362c1d0>, 'Connection to bombayhighcourt.nic.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Calcutta HC Recruitment",
       "url": "https://calcuttahighcourt.gov.in/recruitment",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='calcuttahighcourt.gov.in', port=443): Max retries exceeded with url: /recruitment (Caused by ConnectTimeoutError(<HTTPSConnection(host='calcuttahighcourt.gov.in', port=443) at 0x7fbbe296bfd0>, 'Connection to calcuttahighcourt.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='calcuttahighcourt.gov.in', port=443): Max retries exceeded with url: /recruitment (Caused by ConnectTimeoutError(<HTTPSConnection(host='calcuttahighcourt.gov.in', port=443) at 0x7f12c362e310>, 'Connection to calcuttahighcourt.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Karnataka HC Recruitment",
@@ -311,7 +311,7 @@
       "name": "MP HC Recruitment",
       "url": "https://mphc.gov.in/recruitment-result",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='mphc.gov.in', port=443): Max retries exceeded with url: /recruitment-result (Caused by ConnectTimeoutError(<HTTPSConnection(host='mphc.gov.in', port=443) at 0x7fbbe2e59290>, 'Connection to mphc.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='mphc.gov.in', port=443): Max retries exceeded with url: /recruitment-result (Caused by NameResolutionError(\"HTTPSConnection(host='mphc.gov.in', port=443): Failed to resolve 'mphc.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "name": "Punjab & Haryana HC Recruitment",
@@ -329,7 +329,7 @@
       "name": "AP HC Recruitment",
       "url": "https://aphc.gov.in/recruitments.php",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:33:43.412772"
+      "fetched_at": "2026-12-23T09:01:19.403124"
     },
     {
       "name": "Gujarat HC Recruitment",
@@ -340,20 +340,20 @@
     {
       "name": "Orissa HC Recruitment",
       "url": "https://orissahighcourt.nic.in/Recruitment.asp",
-      "status": "ok",
-      "fetched_at": "2026-12-22T19:33:47.149380"
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='orissahighcourt.nic.in', port=443): Max retries exceeded with url: /Recruitment.asp (Caused by ConnectTimeoutError(<HTTPSConnection(host='orissahighcourt.nic.in', port=443) at 0x7f12c3545f50>, 'Connection to orissahighcourt.nic.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Patna HC Recruitment",
       "url": "https://patnahighcourt.gov.in/recruitmentMain.aspx",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:33:50.319240"
+      "fetched_at": "2026-12-23T09:01:40.126634"
     },
     {
       "name": "Meghalaya HC Recruitment",
       "url": "https://meghalayahighcourt.nic.in/recruitment",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:33:51.567266"
+      "fetched_at": "2026-12-23T09:01:41.421010"
     },
     {
       "name": "Himachal Pradesh HC Recruitment",
@@ -371,43 +371,43 @@
       "name": "AP RERA",
       "url": "https://rera.ap.gov.in",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='rera.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rera.ap.gov.in', port=443): Failed to resolve 'rera.ap.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
+      "error": "HTTPSConnectionPool(host='rera.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rera.ap.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "name": "Telangana RERA",
       "url": "https://rera.telangana.gov.in",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:34:01.206768"
+      "fetched_at": "2026-12-23T09:02:05.671104"
     },
     {
       "name": "Maharashtra RERA Tribunal",
       "url": "https://mahareat.maharashtra.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:34:02.753999"
+      "fetched_at": "2026-12-23T09:02:07.369438"
     },
     {
       "name": "Haryana RERA",
       "url": "https://haryanarera.gov.in",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:34:16.405378"
+      "fetched_at": "2026-12-23T09:02:09.654887"
     },
     {
       "name": "Punjab RERA",
       "url": "https://rera.punjab.gov.in/appellate-tribunal.html",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='rera.punjab.gov.in', port=443): Max retries exceeded with url: /appellate-tribunal.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.punjab.gov.in', port=443) at 0x7fbbe22f4f50>, 'Connection to rera.punjab.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='rera.punjab.gov.in', port=443): Max retries exceeded with url: /appellate-tribunal.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.punjab.gov.in', port=443) at 0x7f12c3202fd0>, 'Connection to rera.punjab.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Karnataka RERA",
       "url": "https://rera.karnataka.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='rera.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.karnataka.gov.in', port=443) at 0x7fbbe23826d0>, 'Connection to rera.karnataka.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='rera.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.karnataka.gov.in', port=443) at 0x7f12c31c9290>, 'Connection to rera.karnataka.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Rajasthan RERA",
       "url": "https://rera.rajasthan.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='rera.rajasthan.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.rajasthan.gov.in', port=443) at 0x7fbbe2383e10>, 'Connection to rera.rajasthan.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='rera.rajasthan.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.rajasthan.gov.in', port=443) at 0x7f12c31cac10>, 'Connection to rera.rajasthan.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "UP RERA",
@@ -419,7 +419,7 @@
       "name": "Tamil Nadu RERA",
       "url": "https://rera.tn.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='rera.tn.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.tn.gov.in', port=443) at 0x7fbbe230ec10>, 'Connection to rera.tn.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='rera.tn.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.tn.gov.in', port=443) at 0x7f12c31cb890>, 'Connection to rera.tn.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Gujarat RERA",
@@ -431,31 +431,31 @@
       "name": "Maharashtra RERA",
       "url": "https://maharera.maharashtra.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:35:36.911183"
+      "fetched_at": "2026-12-23T09:03:32.986082"
     },
     {
       "name": "Delhi ERC",
       "url": "https://www.derc.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:35:38.359084"
+      "fetched_at": "2026-12-23T09:03:34.814704"
     },
     {
       "name": "MP ERC",
       "url": "https://www.mperc.in",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:35:39.085858"
+      "fetched_at": "2026-12-23T09:03:35.492253"
     },
     {
       "name": "UP ERC",
       "url": "https://www.uperc.org/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:35:39.828135"
+      "fetched_at": "2026-12-23T09:03:36.120002"
     },
     {
       "name": "Chhattisgarh ERC",
       "url": "https://www.cserc.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:35:42.154266"
+      "fetched_at": "2026-12-23T09:03:39.221081"
     },
     {
       "name": "Rajasthan ERC",
@@ -467,19 +467,19 @@
       "name": "Haryana ERC",
       "url": "https://herc.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='herc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='herc.gov.in', port=443) at 0x7fbbe29b3ed0>, 'Connection to herc.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='herc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='herc.gov.in', port=443) at 0x7f12c37c6190>, 'Connection to herc.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Tamil Nadu ERC",
       "url": "https://www.tnerc.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='www.tnerc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tnerc.gov.in', port=443) at 0x7fbbe276a090>, 'Connection to www.tnerc.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='www.tnerc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tnerc.gov.in', port=443) at 0x7f12c2a3ff10>, 'Connection to www.tnerc.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "AP ERC",
       "url": "https://www.aperc.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='www.aperc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aperc.gov.in', port=443) at 0x7fbbe276b750>, 'Connection to www.aperc.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='www.aperc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aperc.gov.in', port=443) at 0x7f12c29fdb10>, 'Connection to www.aperc.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "Kerala ERC",
@@ -491,7 +491,7 @@
       "name": "AP SIC",
       "url": "https://sic.ap.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='sic.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='sic.ap.gov.in', port=443): Failed to resolve 'sic.ap.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
+      "error": "HTTPSConnectionPool(host='sic.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='sic.ap.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "name": "Telangana SIC",
@@ -515,13 +515,13 @@
       "name": "Karnataka Appellate Tribunal",
       "url": "https://kapt.karnataka.gov.in/",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='kapt.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='kapt.karnataka.gov.in', port=443) at 0x7fbbe29b2210>, 'Connection to kapt.karnataka.gov.in timed out. (connect timeout=15)'))"
+      "error": "HTTPSConnectionPool(host='kapt.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='kapt.karnataka.gov.in', port=443) at 0x7f12c29ca990>, 'Connection to kapt.karnataka.gov.in timed out. (connect timeout=15)'))"
     },
     {
       "name": "LiveLaw Job Updates",
       "url": "https://www.livelaw.in/job-updates",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:05.259724"
+      "fetched_at": "2026-12-23T09:05:20.313210"
     },
     {
       "name": "LiveLaw - Tribunal Vacancy",
@@ -533,79 +533,79 @@
       "name": "LiveLaw - Consumer Commission",
       "url": "https://www.livelaw.in/tags/consumer-commission",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:09.616815"
+      "fetched_at": "2026-12-23T09:05:24.769857"
     },
     {
       "name": "LiveLaw - Presiding Officer",
       "url": "https://www.livelaw.in/tags/presiding-officer",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:10.038893"
+      "fetched_at": "2026-12-23T09:05:25.223678"
     },
     {
       "name": "GovtJobGuru Judicial Jobs",
       "url": "https://govtjobguru.in/govt-jobs-by-department/judicial-jobs/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:11.498001"
+      "fetched_at": "2026-12-23T09:05:27.054992"
     },
     {
       "name": "Verdictum Job Updates",
       "url": "https://www.verdictum.in/job-updates",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:12.763784"
+      "fetched_at": "2026-12-23T09:05:27.813549"
     },
     {
       "name": "LiveLaw - Tribunal",
       "url": "https://www.livelaw.in/tags/tribunal",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:13.214516"
+      "fetched_at": "2026-12-23T09:05:28.231571"
     },
     {
       "name": "LiveLaw - Judicial Appointments",
       "url": "https://www.livelaw.in/tags/judicial-appointments",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:13.602253"
+      "fetched_at": "2026-12-23T09:05:28.640610"
     },
     {
       "name": "LiveLaw - Collegium",
       "url": "https://www.livelaw.in/tags/collegium",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:13.734098"
+      "fetched_at": "2026-12-23T09:05:29.017179"
     },
     {
       "name": "LiveLaw - NCLT",
       "url": "https://www.livelaw.in/tags/nclt",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:14.108809"
+      "fetched_at": "2026-12-23T09:05:29.500491"
     },
     {
       "name": "LiveLaw - NGT",
       "url": "https://www.livelaw.in/tags/ngt",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:14.736754"
+      "fetched_at": "2026-12-23T09:05:29.941706"
     },
     {
       "name": "Bar and Bench News",
       "url": "https://www.barandbench.com/news",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:14.911046"
+      "fetched_at": "2026-12-23T09:05:30.197186"
     },
     {
       "name": "SC Observer",
       "url": "https://www.scobserver.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:16.395368"
+      "fetched_at": "2026-12-23T09:05:31.969221"
     },
     {
       "name": "Verdictum Court Updates",
       "url": "https://www.verdictum.in/court-updates",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:17.128070"
+      "fetched_at": "2026-12-23T09:05:33.114807"
     },
     {
       "name": "DOJ Homepage News",
       "url": "https://doj.gov.in/",
       "status": "ok",
-      "fetched_at": "2026-12-22T19:37:19.020975"
+      "fetched_at": "2026-12-23T09:05:34.749345"
     }
   ],
   "vacancies": [
@@ -620,7 +620,7 @@
       "posted_date": null,
       "last_date": "2026-12-27",
       "status": "active",
-      "scraped_at": "2026-12-22T19:37:05.356492",
+      "scraped_at": "2026-12-23T09:05:22.434179",
       "quality_score": 65
     },
     {
@@ -634,7 +634,7 @@
       "posted_date": null,
       "last_date": "2026-12-27",
       "status": "active",
-      "scraped_at": "2026-12-22T19:37:05.900341",
+      "scraped_at": "2026-12-23T09:05:22.929067",
       "quality_score": 65
     },
     {
@@ -648,7 +648,7 @@
       "posted_date": null,
       "last_date": "2027-01-06",
       "status": "active",
-      "scraped_at": "2026-12-22T19:30:04.811724",
+      "scraped_at": "2026-12-23T08:57:22.298922",
       "quality_score": 40
     },
     {
@@ -662,7 +662,7 @@
       "posted_date": "2025-08-18",
       "last_date": "2027-01-09",
       "status": "active",
-      "scraped_at": "2026-12-22T19:35:39.093622",
+      "scraped_at": "2026-12-23T09:03:35.499948",
       "quality_score": 45
     },
     {
@@ -676,7 +676,7 @@
       "posted_date": "2025-08-18",
       "last_date": "2027-01-09",
       "status": "active",
-      "scraped_at": "2026-12-22T19:35:39.098394",
+      "scraped_at": "2026-12-23T09:03:35.504448",
       "quality_score": 45
     },
     {
@@ -690,7 +690,7 @@
       "posted_date": "2025-08-18",
       "last_date": "2027-01-09",
       "status": "active",
-      "scraped_at": "2026-12-22T19:35:39.104968",
+      "scraped_at": "2026-12-23T09:03:35.510683",
       "quality_score": 45
     },
     {
@@ -704,7 +704,7 @@
       "posted_date": "2025-08-18",
       "last_date": "2027-01-09",
       "status": "active",
-      "scraped_at": "2026-12-22T19:35:39.095992",
+      "scraped_at": "2026-12-23T09:03:35.502193",
       "quality_score": 40
     },
     {
@@ -718,7 +718,7 @@
       "posted_date": "2025-08-18",
       "last_date": "2027-01-09",
       "status": "active",
-      "scraped_at": "2026-12-22T19:35:39.100654",
+      "scraped_at": "2026-12-23T09:03:35.506573",
       "quality_score": 40
     },
     {
@@ -732,7 +732,7 @@
       "posted_date": "2026-12-16",
       "last_date": "2027-01-11",
       "status": "active",
-      "scraped_at": "2026-12-22T19:30:42.252064",
+      "scraped_at": "2026-12-23T08:58:01.624053",
       "quality_score": 55
     },
     {
@@ -746,7 +746,7 @@
       "posted_date": "2026-12-16",
       "last_date": "2027-01-11",
       "status": "active",
-      "scraped_at": "2026-12-22T19:30:42.253888",
+      "scraped_at": "2026-12-23T08:58:01.625872",
       "quality_score": 55
     },
     {
@@ -760,7 +760,7 @@
       "posted_date": "2026-11-25",
       "last_date": "2028-09-01",
       "status": "active",
-      "scraped_at": "2026-12-22T19:31:37.320547",
+      "scraped_at": "2026-12-23T08:59:01.317947",
       "quality_score": 55
     },
     {
@@ -774,7 +774,7 @@
       "posted_date": "2026-11-06",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:29:58.108083",
+      "scraped_at": "2026-12-23T08:57:13.281785",
       "quality_score": 55
     },
     {
@@ -788,7 +788,7 @@
       "posted_date": "2026-02-17",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:33:51.579217",
+      "scraped_at": "2026-12-23T09:01:41.432899",
       "quality_score": 40
     },
     {
@@ -802,7 +802,7 @@
       "posted_date": "2026-11-30",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:29:53.580144",
+      "scraped_at": "2026-12-23T08:57:07.399593",
       "quality_score": 25
     },
     {
@@ -816,7 +816,7 @@
       "posted_date": "2023-03-16",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:30:44.059137",
+      "scraped_at": "2026-12-23T08:58:03.612228",
       "quality_score": 25
     },
     {
@@ -827,10 +827,10 @@
       "detail_url": null,
       "category": "Green Tribunal",
       "type": "ngt",
-      "posted_date": "2026-12-18",
+      "posted_date": "2026-12-23",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:31:23.917657",
+      "scraped_at": "2026-12-23T08:58:45.906997",
       "quality_score": 25
     },
     {
@@ -844,7 +844,7 @@
       "posted_date": "2025-12-02",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:31:37.313613",
+      "scraped_at": "2026-12-23T08:59:01.309601",
       "quality_score": 25
     },
     {
@@ -858,7 +858,7 @@
       "posted_date": "2026-12-17",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:31:37.317454",
+      "scraped_at": "2026-12-23T08:59:01.314259",
       "quality_score": 25
     },
     {
@@ -872,7 +872,7 @@
       "posted_date": "2026-12-17",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:31:37.317986",
+      "scraped_at": "2026-12-23T08:59:01.314807",
       "quality_score": 25
     },
     {
@@ -886,7 +886,7 @@
       "posted_date": "2026-11-13",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:31:37.318560",
+      "scraped_at": "2026-12-23T08:59:01.315343",
       "quality_score": 25
     },
     {
@@ -900,7 +900,7 @@
       "posted_date": "2026-11-02",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:31:37.319108",
+      "scraped_at": "2026-12-23T08:59:01.315911",
       "quality_score": 25
     },
     {
@@ -914,7 +914,7 @@
       "posted_date": "2026-10-15",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:32:01.598848",
+      "scraped_at": "2026-12-23T08:59:40.794053",
       "quality_score": 25
     },
     {
@@ -928,7 +928,7 @@
       "posted_date": "2026-10-15",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:32:01.599530",
+      "scraped_at": "2026-12-23T08:59:40.794725",
       "quality_score": 25
     },
     {
@@ -942,7 +942,7 @@
       "posted_date": "2026-10-12",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:32:01.600186",
+      "scraped_at": "2026-12-23T08:59:40.795382",
       "quality_score": 25
     },
     {
@@ -956,7 +956,7 @@
       "posted_date": "2025-11-01",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:32:01.607209",
+      "scraped_at": "2026-12-23T08:59:40.802757",
       "quality_score": 25
     },
     {
@@ -970,7 +970,7 @@
       "posted_date": "2026-11-17",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:29:53.580574",
+      "scraped_at": "2026-12-23T08:57:07.400006",
       "quality_score": 20
     },
     {
@@ -984,7 +984,7 @@
       "posted_date": "2026-11-06",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:29:53.581095",
+      "scraped_at": "2026-12-23T08:57:07.400515",
       "quality_score": 20
     },
     {
@@ -998,7 +998,7 @@
       "posted_date": "2025-07-02",
       "last_date": null,
       "status": "active",
-      "scraped_at": "2026-12-22T19:35:36.916469",
+      "scraped_at": "2026-12-23T09:03:32.991356",
       "quality_score": 15
     },
     {
@@ -1012,8 +1012,36 @@
       "posted_date": "2022-03-24",
       "last_date": "2026-12-21",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:29:59.477542",
+      "scraped_at": "2026-12-23T08:57:14.852557",
       "quality_score": 55
+    },
+    {
+      "source": "LiveLaw",
+      "title": "Registrar And Deputy Registrar Vacancy At Telecom Disputes Settlement & Appellate Tribunal (TDSAT), New Delhi",
+      "url": "https://www.livelaw.in/job-updates/registrar-and-deputy-registrar-vacancy-at-telecom-disputes-settlement-appellate-tribunal-tdsat-new-delhi-563759",
+      "apply_url": "https://tdsat.gov.in/admin/news/uploads/vacancy circular30112026.pdf",
+      "detail_url": "https://www.livelaw.in/job-updates/registrar-and-deputy-registrar-vacancy-at-telecom-disputes-settlement-appellate-tribunal-tdsat-new-delhi-563759",
+      "category": "Job Update",
+      "type": "livelaw_alert",
+      "posted_date": null,
+      "last_date": "2026-12-20",
+      "status": "expired",
+      "scraped_at": "2026-12-23T09:05:20.914771",
+      "quality_score": 35
+    },
+    {
+      "source": "LiveLaw",
+      "title": "Telecom Disputes Settlement & Appellate Tribunal  (TDSAT), New Delhi invites online application for the post of Registrar and  Deputy Registrar on deputation basis.    Name of the Post:  Registrar and",
+      "url": "https://www.livelaw.in/job-updates/registrar-and-deputy-registrar-vacancy-at-telecom-disputes-settlement-appellate-tribunal-tdsat-new-delhi-563759",
+      "apply_url": "https://tdsat.gov.in/admin/news/uploads/vacancy circular30112026.pdf",
+      "detail_url": "https://www.livelaw.in/job-updates/registrar-and-deputy-registrar-vacancy-at-telecom-disputes-settlement-appellate-tribunal-tdsat-new-delhi-563759",
+      "category": "Job Update",
+      "type": "livelaw_alert",
+      "posted_date": null,
+      "last_date": "2026-12-20",
+      "status": "expired",
+      "scraped_at": "2026-12-23T09:05:21.412468",
+      "quality_score": 35
     },
     {
       "source": "Verdictum",
@@ -1026,7 +1054,7 @@
       "posted_date": "2026-12-01",
       "last_date": "2026-12-20",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:37:12.765523",
+      "scraped_at": "2026-12-23T09:05:27.815268",
       "quality_score": 15
     },
     {
@@ -1040,7 +1068,7 @@
       "posted_date": "2026-12-04",
       "last_date": "2026-12-17",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:33:51.571614",
+      "scraped_at": "2026-12-23T09:01:41.425319",
       "quality_score": 25
     },
     {
@@ -1054,7 +1082,7 @@
       "posted_date": "2026-12-04",
       "last_date": "2026-12-17",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:33:51.572970",
+      "scraped_at": "2026-12-23T09:01:41.426713",
       "quality_score": 25
     },
     {
@@ -1068,7 +1096,7 @@
       "posted_date": "2026-12-01",
       "last_date": "2026-12-17",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:33:51.580586",
+      "scraped_at": "2026-12-23T09:01:41.434246",
       "quality_score": 25
     },
     {
@@ -1082,7 +1110,7 @@
       "posted_date": null,
       "last_date": "2026-12-11",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.812340",
+      "scraped_at": "2026-12-23T08:57:22.299542",
       "quality_score": 15
     },
     {
@@ -1096,7 +1124,7 @@
       "posted_date": null,
       "last_date": "2026-12-08",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.812781",
+      "scraped_at": "2026-12-23T08:57:22.299990",
       "quality_score": 15
     },
     {
@@ -1110,7 +1138,7 @@
       "posted_date": null,
       "last_date": "2026-11-20",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.813114",
+      "scraped_at": "2026-12-23T08:57:22.300326",
       "quality_score": 15
     },
     {
@@ -1124,7 +1152,7 @@
       "posted_date": null,
       "last_date": "2026-10-27",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.813463",
+      "scraped_at": "2026-12-23T08:57:22.300675",
       "quality_score": 15
     },
     {
@@ -1138,7 +1166,7 @@
       "posted_date": null,
       "last_date": "2026-10-18",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.813948",
+      "scraped_at": "2026-12-23T08:57:22.301192",
       "quality_score": 15
     },
     {
@@ -1152,7 +1180,7 @@
       "posted_date": null,
       "last_date": "2026-10-08",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.814481",
+      "scraped_at": "2026-12-23T08:57:22.301716",
       "quality_score": 15
     },
     {
@@ -1166,7 +1194,7 @@
       "posted_date": "2026-09-01",
       "last_date": "2026-09-30",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:32:01.601746",
+      "scraped_at": "2026-12-23T08:59:40.796961",
       "quality_score": 25
     },
     {
@@ -1180,7 +1208,7 @@
       "posted_date": null,
       "last_date": "2026-09-30",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:32:01.602619",
+      "scraped_at": "2026-12-23T08:59:40.797856",
       "quality_score": 15
     },
     {
@@ -1194,7 +1222,7 @@
       "posted_date": null,
       "last_date": "2026-09-21",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:31:31.636837",
+      "scraped_at": "2026-12-23T08:58:54.827140",
       "quality_score": 15
     },
     {
@@ -1208,7 +1236,7 @@
       "posted_date": null,
       "last_date": "2026-09-11",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:31:39.013432",
+      "scraped_at": "2026-12-23T08:59:03.311797",
       "quality_score": 15
     },
     {
@@ -1222,7 +1250,7 @@
       "posted_date": "2026-08-01",
       "last_date": "2026-08-31",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:31:31.637370",
+      "scraped_at": "2026-12-23T08:58:54.827676",
       "quality_score": 25
     },
     {
@@ -1236,7 +1264,7 @@
       "posted_date": "2026-07-01",
       "last_date": "2026-07-15",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:31:31.638250",
+      "scraped_at": "2026-12-23T08:58:54.828521",
       "quality_score": 25
     },
     {
@@ -1250,7 +1278,7 @@
       "posted_date": null,
       "last_date": "2026-06-22",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.814846",
+      "scraped_at": "2026-12-23T08:57:22.302077",
       "quality_score": 15
     },
     {
@@ -1264,7 +1292,7 @@
       "posted_date": null,
       "last_date": "2026-06-02",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:33:51.574714",
+      "scraped_at": "2026-12-23T09:01:41.428364",
       "quality_score": 30
     },
     {
@@ -1278,7 +1306,7 @@
       "posted_date": null,
       "last_date": "2026-05-18",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.815752",
+      "scraped_at": "2026-12-23T08:57:22.302965",
       "quality_score": 15
     },
     {
@@ -1292,7 +1320,7 @@
       "posted_date": null,
       "last_date": "2026-05-12",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.815239",
+      "scraped_at": "2026-12-23T08:57:22.302475",
       "quality_score": 15
     },
     {
@@ -1306,7 +1334,7 @@
       "posted_date": null,
       "last_date": "2026-04-30",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:33:51.577087",
+      "scraped_at": "2026-12-23T09:01:41.430772",
       "quality_score": 30
     },
     {
@@ -1320,7 +1348,7 @@
       "posted_date": null,
       "last_date": "2026-04-08",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.816111",
+      "scraped_at": "2026-12-23T08:57:22.303318",
       "quality_score": 15
     },
     {
@@ -1334,7 +1362,7 @@
       "posted_date": null,
       "last_date": "2026-02-27",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.816703",
+      "scraped_at": "2026-12-23T08:57:22.303902",
       "quality_score": 15
     },
     {
@@ -1348,7 +1376,7 @@
       "posted_date": null,
       "last_date": "2026-02-23",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.817575",
+      "scraped_at": "2026-12-23T08:57:22.304773",
       "quality_score": 15
     },
     {
@@ -1362,7 +1390,7 @@
       "posted_date": null,
       "last_date": "2026-02-19",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.817039",
+      "scraped_at": "2026-12-23T08:57:22.304236",
       "quality_score": 15
     },
     {
@@ -1376,7 +1404,7 @@
       "posted_date": "2025-12-01",
       "last_date": "2025-12-11",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:37:10.040748",
+      "scraped_at": "2026-12-23T09:05:25.225535",
       "quality_score": 60
     },
     {
@@ -1390,7 +1418,7 @@
       "posted_date": "2025-12-01",
       "last_date": "2025-12-11",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:37:10.102783",
+      "scraped_at": "2026-12-23T09:05:25.621682",
       "quality_score": 35
     },
     {
@@ -1404,7 +1432,7 @@
       "posted_date": null,
       "last_date": "2025-08-27",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.819422",
+      "scraped_at": "2026-12-23T08:57:22.306537",
       "quality_score": 15
     },
     {
@@ -1418,7 +1446,7 @@
       "posted_date": null,
       "last_date": "2025-08-25",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.820156",
+      "scraped_at": "2026-12-23T08:57:22.307231",
       "quality_score": 15
     },
     {
@@ -1432,7 +1460,7 @@
       "posted_date": "2025-08-01",
       "last_date": "2025-08-05",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:37:10.706767",
+      "scraped_at": "2026-12-23T09:05:26.117864",
       "quality_score": 60
     },
     {
@@ -1446,7 +1474,7 @@
       "posted_date": null,
       "last_date": "2025-07-03",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.822033",
+      "scraped_at": "2026-12-23T08:57:22.309031",
       "quality_score": 15
     },
     {
@@ -1460,7 +1488,7 @@
       "posted_date": null,
       "last_date": "2025-06-30",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.820823",
+      "scraped_at": "2026-12-23T08:57:22.307848",
       "quality_score": 15
     },
     {
@@ -1474,7 +1502,7 @@
       "posted_date": "2025-06-01",
       "last_date": "2025-06-23",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:31:31.640332",
+      "scraped_at": "2026-12-23T08:58:54.830834",
       "quality_score": 25
     },
     {
@@ -1488,7 +1516,7 @@
       "posted_date": null,
       "last_date": "2025-03-19",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.822621",
+      "scraped_at": "2026-12-23T08:57:22.309575",
       "quality_score": 15
     },
     {
@@ -1502,7 +1530,7 @@
       "posted_date": null,
       "last_date": "2025-03-07",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.823698",
+      "scraped_at": "2026-12-23T08:57:22.310597",
       "quality_score": 15
     },
     {
@@ -1516,7 +1544,7 @@
       "posted_date": null,
       "last_date": "2025-02-10",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.824615",
+      "scraped_at": "2026-12-23T08:57:22.311478",
       "quality_score": 15
     },
     {
@@ -1530,7 +1558,7 @@
       "posted_date": null,
       "last_date": "2024-12-31",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.825694",
+      "scraped_at": "2026-12-23T08:57:22.312512",
       "quality_score": 15
     },
     {
@@ -1544,7 +1572,7 @@
       "posted_date": null,
       "last_date": "2024-12-12",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.825104",
+      "scraped_at": "2026-12-23T08:57:22.311951",
       "quality_score": 15
     },
     {
@@ -1558,7 +1586,7 @@
       "posted_date": "2024-09-01",
       "last_date": "2024-09-24",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:31:31.643622",
+      "scraped_at": "2026-12-23T08:58:54.832777",
       "quality_score": 25
     },
     {
@@ -1572,7 +1600,7 @@
       "posted_date": null,
       "last_date": "2024-09-20",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.826498",
+      "scraped_at": "2026-12-23T08:57:22.313296",
       "quality_score": 15
     },
     {
@@ -1586,7 +1614,7 @@
       "posted_date": null,
       "last_date": "2024-09-20",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.827122",
+      "scraped_at": "2026-12-23T08:57:22.313902",
       "quality_score": 15
     },
     {
@@ -1600,7 +1628,7 @@
       "posted_date": null,
       "last_date": "2024-09-16",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.828012",
+      "scraped_at": "2026-12-23T08:57:22.314750",
       "quality_score": 15
     },
     {
@@ -1614,7 +1642,7 @@
       "posted_date": null,
       "last_date": "2024-08-31",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:31:41.200989",
+      "scraped_at": "2026-12-23T08:59:05.588754",
       "quality_score": 15
     },
     {
@@ -1628,7 +1656,7 @@
       "posted_date": null,
       "last_date": "2024-08-10",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.828841",
+      "scraped_at": "2026-12-23T08:57:22.315529",
       "quality_score": 15
     },
     {
@@ -1642,7 +1670,7 @@
       "posted_date": "1998-08-01",
       "last_date": "2024-08-01",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:29:56.987803",
+      "scraped_at": "2026-12-23T08:57:11.736196",
       "quality_score": 55
     },
     {
@@ -1656,7 +1684,7 @@
       "posted_date": null,
       "last_date": "2024-07-03",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.829958",
+      "scraped_at": "2026-12-23T08:57:22.316622",
       "quality_score": 15
     },
     {
@@ -1670,7 +1698,7 @@
       "posted_date": null,
       "last_date": "2024-07-03",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.830311",
+      "scraped_at": "2026-12-23T08:57:22.316994",
       "quality_score": 15
     },
     {
@@ -1684,7 +1712,7 @@
       "posted_date": null,
       "last_date": "2024-06-26",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.829357",
+      "scraped_at": "2026-12-23T08:57:22.316039",
       "quality_score": 15
     },
     {
@@ -1698,7 +1726,7 @@
       "posted_date": null,
       "last_date": "2024-06-24",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.830895",
+      "scraped_at": "2026-12-23T08:57:22.317557",
       "quality_score": 15
     },
     {
@@ -1712,7 +1740,7 @@
       "posted_date": null,
       "last_date": "2024-06-24",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.831254",
+      "scraped_at": "2026-12-23T08:57:22.317931",
       "quality_score": 15
     },
     {
@@ -1726,7 +1754,7 @@
       "posted_date": null,
       "last_date": "2024-03-28",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.831808",
+      "scraped_at": "2026-12-23T08:57:22.318458",
       "quality_score": 15
     },
     {
@@ -1740,7 +1768,7 @@
       "posted_date": null,
       "last_date": "2024-02-27",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.832337",
+      "scraped_at": "2026-12-23T08:57:22.318999",
       "quality_score": 15
     },
     {
@@ -1754,7 +1782,7 @@
       "posted_date": null,
       "last_date": "2023-10-05",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.832874",
+      "scraped_at": "2026-12-23T08:57:22.319511",
       "quality_score": 15
     },
     {
@@ -1768,7 +1796,7 @@
       "posted_date": null,
       "last_date": "2023-08-25",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.834488",
+      "scraped_at": "2026-12-23T08:57:22.321128",
       "quality_score": 15
     },
     {
@@ -1782,7 +1810,7 @@
       "posted_date": null,
       "last_date": "2023-07-31",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.835430",
+      "scraped_at": "2026-12-23T08:57:22.322040",
       "quality_score": 15
     },
     {
@@ -1796,7 +1824,7 @@
       "posted_date": null,
       "last_date": "2023-07-31",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.836490",
+      "scraped_at": "2026-12-23T08:57:22.323062",
       "quality_score": 15
     },
     {
@@ -1810,7 +1838,7 @@
       "posted_date": null,
       "last_date": "2022-12-14",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.838647",
+      "scraped_at": "2026-12-23T08:57:22.325161",
       "quality_score": 15
     },
     {
@@ -1824,7 +1852,7 @@
       "posted_date": null,
       "last_date": "2022-11-11",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.839931",
+      "scraped_at": "2026-12-23T08:57:22.326415",
       "quality_score": 15
     },
     {
@@ -1838,7 +1866,7 @@
       "posted_date": null,
       "last_date": "2022-07-15",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.841261",
+      "scraped_at": "2026-12-23T08:57:22.327727",
       "quality_score": 15
     },
     {
@@ -1852,7 +1880,7 @@
       "posted_date": null,
       "last_date": "2022-04-05",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.842565",
+      "scraped_at": "2026-12-23T08:57:22.328989",
       "quality_score": 15
     },
     {
@@ -1866,7 +1894,7 @@
       "posted_date": null,
       "last_date": "2022-03-11",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.843033",
+      "scraped_at": "2026-12-23T08:57:22.329443",
       "quality_score": 15
     },
     {
@@ -1880,7 +1908,7 @@
       "posted_date": null,
       "last_date": "2022-02-14",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.843745",
+      "scraped_at": "2026-12-23T08:57:22.330121",
       "quality_score": 15
     },
     {
@@ -1894,7 +1922,7 @@
       "posted_date": null,
       "last_date": "2021-10-20",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.845950",
+      "scraped_at": "2026-12-23T08:57:22.332324",
       "quality_score": 15
     },
     {
@@ -1908,7 +1936,7 @@
       "posted_date": null,
       "last_date": "2021-09-11",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.848261",
+      "scraped_at": "2026-12-23T08:57:22.334674",
       "quality_score": 15
     },
     {
@@ -1922,7 +1950,7 @@
       "posted_date": null,
       "last_date": "2021-02-01",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.851129",
+      "scraped_at": "2026-12-23T08:57:22.337540",
       "quality_score": 15
     },
     {
@@ -1936,7 +1964,7 @@
       "posted_date": null,
       "last_date": "2020-10-19",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.851984",
+      "scraped_at": "2026-12-23T08:57:22.338413",
       "quality_score": 15
     },
     {
@@ -1950,7 +1978,7 @@
       "posted_date": null,
       "last_date": "2020-09-11",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.852796",
+      "scraped_at": "2026-12-23T08:57:22.339246",
       "quality_score": 15
     },
     {
@@ -1964,7 +1992,7 @@
       "posted_date": null,
       "last_date": "2020-07-31",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.853594",
+      "scraped_at": "2026-12-23T08:57:22.340061",
       "quality_score": 15
     },
     {
@@ -1978,7 +2006,7 @@
       "posted_date": null,
       "last_date": "2020-02-20",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.854458",
+      "scraped_at": "2026-12-23T08:57:22.340943",
       "quality_score": 15
     },
     {
@@ -1992,7 +2020,7 @@
       "posted_date": null,
       "last_date": "2019-12-27",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.855490",
+      "scraped_at": "2026-12-23T08:57:22.342003",
       "quality_score": 15
     },
     {
@@ -2006,7 +2034,7 @@
       "posted_date": null,
       "last_date": "2019-10-07",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.855979",
+      "scraped_at": "2026-12-23T08:57:22.342524",
       "quality_score": 15
     },
     {
@@ -2020,7 +2048,7 @@
       "posted_date": null,
       "last_date": "2019-07-05",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.856470",
+      "scraped_at": "2026-12-23T08:57:22.343036",
       "quality_score": 15
     },
     {
@@ -2034,7 +2062,7 @@
       "posted_date": null,
       "last_date": "2019-06-11",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.857050",
+      "scraped_at": "2026-12-23T08:57:22.343632",
       "quality_score": 15
     },
     {
@@ -2048,7 +2076,7 @@
       "posted_date": null,
       "last_date": "2019-01-18",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.859529",
+      "scraped_at": "2026-12-23T08:57:22.346126",
       "quality_score": 15
     },
     {
@@ -2062,7 +2090,7 @@
       "posted_date": null,
       "last_date": "2018-01-05",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.863481",
+      "scraped_at": "2026-12-23T08:57:22.350076",
       "quality_score": 15
     },
     {
@@ -2076,7 +2104,7 @@
       "posted_date": null,
       "last_date": "2017-12-15",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.864757",
+      "scraped_at": "2026-12-23T08:57:22.351346",
       "quality_score": 15
     },
     {
@@ -2090,7 +2118,7 @@
       "posted_date": null,
       "last_date": "2017-12-01",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.865456",
+      "scraped_at": "2026-12-23T08:57:22.352061",
       "quality_score": 15
     },
     {
@@ -2104,7 +2132,7 @@
       "posted_date": null,
       "last_date": "2017-05-01",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.866327",
+      "scraped_at": "2026-12-23T08:57:22.352960",
       "quality_score": 15
     },
     {
@@ -2118,7 +2146,7 @@
       "posted_date": null,
       "last_date": "2017-03-31",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.867821",
+      "scraped_at": "2026-12-23T08:57:22.354454",
       "quality_score": 15
     },
     {
@@ -2132,7 +2160,7 @@
       "posted_date": null,
       "last_date": "2016-12-30",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.869135",
+      "scraped_at": "2026-12-23T08:57:22.355787",
       "quality_score": 15
     },
     {
@@ -2146,7 +2174,7 @@
       "posted_date": null,
       "last_date": "2016-06-24",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.871033",
+      "scraped_at": "2026-12-23T08:57:22.357749",
       "quality_score": 15
     },
     {
@@ -2160,7 +2188,7 @@
       "posted_date": null,
       "last_date": "2016-05-30",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.871716",
+      "scraped_at": "2026-12-23T08:57:22.358432",
       "quality_score": 15
     },
     {
@@ -2174,7 +2202,7 @@
       "posted_date": null,
       "last_date": "2016-05-30",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.872735",
+      "scraped_at": "2026-12-23T08:57:22.359490",
       "quality_score": 15
     },
     {
@@ -2188,7 +2216,7 @@
       "posted_date": null,
       "last_date": "2016-04-01",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.873770",
+      "scraped_at": "2026-12-23T08:57:22.360545",
       "quality_score": 15
     },
     {
@@ -2202,7 +2230,7 @@
       "posted_date": null,
       "last_date": "2016-03-14",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.874411",
+      "scraped_at": "2026-12-23T08:57:22.361196",
       "quality_score": 15
     },
     {
@@ -2216,7 +2244,7 @@
       "posted_date": null,
       "last_date": "2016-02-26",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.875499",
+      "scraped_at": "2026-12-23T08:57:22.362296",
       "quality_score": 15
     },
     {
@@ -2230,7 +2258,7 @@
       "posted_date": null,
       "last_date": "2015-10-09",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.877028",
+      "scraped_at": "2026-12-23T08:57:22.363856",
       "quality_score": 15
     },
     {
@@ -2244,7 +2272,7 @@
       "posted_date": null,
       "last_date": "2015-06-05",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.878315",
+      "scraped_at": "2026-12-23T08:57:22.365158",
       "quality_score": 15
     },
     {
@@ -2258,7 +2286,7 @@
       "posted_date": null,
       "last_date": "2015-03-23",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.880798",
+      "scraped_at": "2026-12-23T08:57:22.367692",
       "quality_score": 15
     },
     {
@@ -2272,7 +2300,7 @@
       "posted_date": null,
       "last_date": "2015-01-16",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.882594",
+      "scraped_at": "2026-12-23T08:57:22.369495",
       "quality_score": 15
     },
     {
@@ -2286,7 +2314,7 @@
       "posted_date": null,
       "last_date": "2014-12-26",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.883414",
+      "scraped_at": "2026-12-23T08:57:22.370335",
       "quality_score": 15
     },
     {
@@ -2300,7 +2328,7 @@
       "posted_date": null,
       "last_date": "2014-11-18",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.884515",
+      "scraped_at": "2026-12-23T08:57:22.371399",
       "quality_score": 15
     },
     {
@@ -2314,131 +2342,134 @@
       "posted_date": null,
       "last_date": "2014-09-26",
       "status": "expired",
-      "scraped_at": "2026-12-22T19:30:04.885813",
+      "scraped_at": "2026-12-23T08:57:22.372708",
       "quality_score": 15
     }
   ],
   "news": [],
   "errors": [
+    "Failed to fetch Dept of Legal Affairs - Vacancy Circulars: HTTPSConnectionPool(host='www.legalaffairs.gov.in', port=443): Read timed out. (read timeout=15)",
     "Failed to fetch UPSC Vacancy Circulars: 404 Client Error: Not Found for url: https://www.upsc.gov.in/recruitment/vacancy-circulars/",
     "Failed to fetch UPSC Vacancy Circulars (alt): 404 Client Error: Not Found for url: https://www.upsc.gov.in/recruitment/vacancy-circulars/",
     "Failed to fetch NCLT Job Openings: 404 Client Error: Not Found for url: https://nclt.gov.in/job-openings",
-    "Failed to fetch ITAT: HTTPSConnectionPool(host='itat.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='itat.gov.in', port=443) at 0x7fbbe2b88790>, 'Connection to itat.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch ITAT: HTTPSConnectionPool(host='itat.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='itat.gov.in', port=443) at 0x7f12c3398d10>, 'Connection to itat.gov.in timed out. (connect timeout=15)'))",
     "Failed to fetch CERC Vacancies: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
     "Failed to fetch DRT/DRAT - Ministry of Finance: 404 Client Error: Not Found for url: https://financialservices.gov.in/beta/en/page/debts-recovery-tribunals-debts-recovery-appellate-tribunals",
-    "Failed to fetch Railway Claims Tribunal: HTTPSConnectionPool(host='rct.indianrail.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rct.indianrail.gov.in', port=443) at 0x7fbbe2fe4390>, 'Connection to rct.indianrail.gov.in timed out. (connect timeout=15)'))",
-    "Failed to fetch Armed Forces Tribunal - Vacancies: HTTPSConnectionPool(host='aftdelhi.nic.in', port=443): Max retries exceeded with url: /index.php/vacancies (Caused by ConnectTimeoutError(<HTTPSConnection(host='aftdelhi.nic.in', port=443) at 0x7fbbe28b9510>, 'Connection to aftdelhi.nic.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Railway Claims Tribunal: HTTPSConnectionPool(host='rct.indianrail.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rct.indianrail.gov.in', port=443) at 0x7f12c34f2dd0>, 'Connection to rct.indianrail.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Armed Forces Tribunal - Vacancies: HTTPSConnectionPool(host='aftdelhi.nic.in', port=443): Max retries exceeded with url: /index.php/vacancies (Caused by ConnectTimeoutError(<HTTPSConnection(host='aftdelhi.nic.in', port=443) at 0x7f12c34f2090>, 'Connection to aftdelhi.nic.in timed out. (connect timeout=15)'))",
     "Failed to fetch NCDRC Careers: 404 Client Error: Not Found for url: https://ncdrc.nic.in/careers.html",
-    "Failed to fetch Lokpal: HTTPSConnectionPool(host='lokpal.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='lokpal.gov.in', port=443) at 0x7fbbe28e3790>, 'Connection to lokpal.gov.in timed out. (connect timeout=15)'))",
-    "Failed to fetch Ministry of Consumer Affairs: HTTPSConnectionPool(host='consumeraffairs.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='consumeraffairs.nic.in', port=443) at 0x7fbbe2922410>, 'Connection to consumeraffairs.nic.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Lokpal: HTTPSConnectionPool(host='lokpal.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='lokpal.gov.in', port=443) at 0x7f12c37f3310>, 'Connection to lokpal.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Ministry of Consumer Affairs: HTTPSConnectionPool(host='consumeraffairs.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='consumeraffairs.nic.in', port=443) at 0x7f12c368e710>, 'Connection to consumeraffairs.nic.in timed out. (connect timeout=15)'))",
     "Failed to fetch Confonet - Consumer Commissions: HTTPSConnectionPool(host='confonet.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='confonet.nic.in', port=443): Failed to resolve 'confonet.nic.in' ([Errno -2] Name or service not known)\"))",
-    "Failed to fetch CGIT Labour Courts: HTTPSConnectionPool(host='cgit.labour.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cgit.labour.gov.in', port=443) at 0x7fbbe2e99750>, 'Connection to cgit.labour.gov.in timed out. (connect timeout=15)'))",
-    "Failed to fetch Telangana HC: HTTPSConnectionPool(host='tshc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='tshc.gov.in', port=443) at 0x7fbbe2e980d0>, 'Connection to tshc.gov.in timed out. (connect timeout=15)'))",
-    "Failed to fetch Madras HC: HTTPSConnectionPool(host='hcmadras.tn.gov.in', port=443): Max retries exceeded with url: /vacancy.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='hcmadras.tn.gov.in', port=443) at 0x7fbbe2ea8550>, 'Connection to hcmadras.tn.gov.in timed out. (connect timeout=15)'))",
-    "Failed to fetch Gauhati HC: HTTPSConnectionPool(host='ghconline.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ghconline.gov.in', port=443) at 0x7fbbe2fde010>, 'Connection to ghconline.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch CGIT Labour Courts: HTTPSConnectionPool(host='cgit.labour.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cgit.labour.gov.in', port=443) at 0x7f12c30471d0>, 'Connection to cgit.labour.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch DOJ Vacancy Positions: HTTPSConnectionPool(host='www.doj.gov.in', port=443): Read timed out. (read timeout=15)",
+    "Failed to fetch Telangana HC: HTTPSConnectionPool(host='tshc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='tshc.gov.in', port=443) at 0x7f12c37c7110>, 'Connection to tshc.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Madras HC: HTTPSConnectionPool(host='hcmadras.tn.gov.in', port=443): Max retries exceeded with url: /vacancy.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='hcmadras.tn.gov.in', port=443) at 0x7f12c3376850>, 'Connection to hcmadras.tn.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Gauhati HC: HTTPSConnectionPool(host='ghconline.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ghconline.gov.in', port=443) at 0x7f12c351f690>, 'Connection to ghconline.gov.in timed out. (connect timeout=15)'))",
     "Failed to fetch Jharkhand HC: 404 Client Error: Not Found for url: https://jharkhandhighcourt.nic.in/vacancies-other-govt-deppt.php",
-    "Failed to fetch Bombay HC Recruitment: HTTPSConnectionPool(host='bombayhighcourt.nic.in', port=443): Max retries exceeded with url: /recruitment.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='bombayhighcourt.nic.in', port=443) at 0x7fbbe296a950>, 'Connection to bombayhighcourt.nic.in timed out. (connect timeout=15)'))",
-    "Failed to fetch Calcutta HC Recruitment: HTTPSConnectionPool(host='calcuttahighcourt.gov.in', port=443): Max retries exceeded with url: /recruitment (Caused by ConnectTimeoutError(<HTTPSConnection(host='calcuttahighcourt.gov.in', port=443) at 0x7fbbe296bfd0>, 'Connection to calcuttahighcourt.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Bombay HC Recruitment: HTTPSConnectionPool(host='bombayhighcourt.nic.in', port=443): Max retries exceeded with url: /recruitment.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='bombayhighcourt.nic.in', port=443) at 0x7f12c362c1d0>, 'Connection to bombayhighcourt.nic.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Calcutta HC Recruitment: HTTPSConnectionPool(host='calcuttahighcourt.gov.in', port=443): Max retries exceeded with url: /recruitment (Caused by ConnectTimeoutError(<HTTPSConnection(host='calcuttahighcourt.gov.in', port=443) at 0x7f12c362e310>, 'Connection to calcuttahighcourt.gov.in timed out. (connect timeout=15)'))",
     "Failed to fetch Karnataka HC Recruitment: HTTPSConnectionPool(host='highcourtofkarnatakaatbangalore.kar.nic.in', port=443): Max retries exceeded with url: /recruitment.asp (Caused by NameResolutionError(\"HTTPSConnection(host='highcourtofkarnatakaatbangalore.kar.nic.in', port=443): Failed to resolve 'highcourtofkarnatakaatbangalore.kar.nic.in' ([Errno -2] Name or service not known)\"))",
     "Failed to fetch Kerala HC Recruitment: HTTPSConnectionPool(host='highcourtofkerala.nic.in', port=443): Max retries exceeded with url: /index.php/vacancy (Caused by NameResolutionError(\"HTTPSConnection(host='highcourtofkerala.nic.in', port=443): Failed to resolve 'highcourtofkerala.nic.in' ([Errno -2] Name or service not known)\"))",
-    "Failed to fetch MP HC Recruitment: HTTPSConnectionPool(host='mphc.gov.in', port=443): Max retries exceeded with url: /recruitment-result (Caused by ConnectTimeoutError(<HTTPSConnection(host='mphc.gov.in', port=443) at 0x7fbbe2e59290>, 'Connection to mphc.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch MP HC Recruitment: HTTPSConnectionPool(host='mphc.gov.in', port=443): Max retries exceeded with url: /recruitment-result (Caused by NameResolutionError(\"HTTPSConnection(host='mphc.gov.in', port=443): Failed to resolve 'mphc.gov.in' ([Errno -3] Temporary failure in name resolution)\"))",
     "Failed to fetch Punjab & Haryana HC Recruitment: HTTPSConnectionPool(host='highcourtchd.gov.in', port=443): Max retries exceeded with url: /sub_pages/left_menu/recruitment/recruitment.html (Caused by NewConnectionError(\"HTTPSConnection(host='highcourtchd.gov.in', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
     "Failed to fetch Rajasthan HC Recruitment: 404 Client Error: Not Found for url: https://hcraj.nic.in/hcraj/recruitments.php",
     "Failed to fetch Gujarat HC Recruitment: 404 Client Error: Not Found for url: https://gujarathighcourt.nic.in/recruitment",
+    "Failed to fetch Orissa HC Recruitment: HTTPSConnectionPool(host='orissahighcourt.nic.in', port=443): Max retries exceeded with url: /Recruitment.asp (Caused by ConnectTimeoutError(<HTTPSConnection(host='orissahighcourt.nic.in', port=443) at 0x7f12c3545f50>, 'Connection to orissahighcourt.nic.in timed out. (connect timeout=15)'))",
     "Failed to fetch Himachal Pradesh HC Recruitment: HTTPSConnectionPool(host='hptribunalhp.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='hptribunalhp.nic.in', port=443): Failed to resolve 'hptribunalhp.nic.in' ([Errno -2] Name or service not known)\"))",
     "Failed to fetch Tripura HC Recruitment: 404 Client Error: Not Found for url: https://thc.nic.in/central/vacancy.aspx",
-    "Failed to fetch AP RERA: HTTPSConnectionPool(host='rera.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rera.ap.gov.in', port=443): Failed to resolve 'rera.ap.gov.in' ([Errno -3] Temporary failure in name resolution)\"))",
-    "Failed to fetch Punjab RERA: HTTPSConnectionPool(host='rera.punjab.gov.in', port=443): Max retries exceeded with url: /appellate-tribunal.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.punjab.gov.in', port=443) at 0x7fbbe22f4f50>, 'Connection to rera.punjab.gov.in timed out. (connect timeout=15)'))",
-    "Failed to fetch Karnataka RERA: HTTPSConnectionPool(host='rera.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.karnataka.gov.in', port=443) at 0x7fbbe23826d0>, 'Connection to rera.karnataka.gov.in timed out. (connect timeout=15)'))",
-    "Failed to fetch Rajasthan RERA: HTTPSConnectionPool(host='rera.rajasthan.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.rajasthan.gov.in', port=443) at 0x7fbbe2383e10>, 'Connection to rera.rajasthan.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch AP RERA: HTTPSConnectionPool(host='rera.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rera.ap.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "Failed to fetch Punjab RERA: HTTPSConnectionPool(host='rera.punjab.gov.in', port=443): Max retries exceeded with url: /appellate-tribunal.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.punjab.gov.in', port=443) at 0x7f12c3202fd0>, 'Connection to rera.punjab.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Karnataka RERA: HTTPSConnectionPool(host='rera.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.karnataka.gov.in', port=443) at 0x7f12c31c9290>, 'Connection to rera.karnataka.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Rajasthan RERA: HTTPSConnectionPool(host='rera.rajasthan.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.rajasthan.gov.in', port=443) at 0x7f12c31cac10>, 'Connection to rera.rajasthan.gov.in timed out. (connect timeout=15)'))",
     "Failed to fetch UP RERA: HTTPSConnectionPool(host='rera.up.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rera.up.gov.in', port=443): Failed to resolve 'rera.up.gov.in' ([Errno -2] Name or service not known)\"))",
-    "Failed to fetch Tamil Nadu RERA: HTTPSConnectionPool(host='rera.tn.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.tn.gov.in', port=443) at 0x7fbbe230ec10>, 'Connection to rera.tn.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Tamil Nadu RERA: HTTPSConnectionPool(host='rera.tn.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rera.tn.gov.in', port=443) at 0x7f12c31cb890>, 'Connection to rera.tn.gov.in timed out. (connect timeout=15)'))",
     "Failed to fetch Gujarat RERA: HTTPSConnectionPool(host='gujrera.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='gujrera.gujarat.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
     "Failed to fetch Rajasthan ERC: HTTPSConnectionPool(host='rerc.rajasthan.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rerc.rajasthan.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-    "Failed to fetch Haryana ERC: HTTPSConnectionPool(host='herc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='herc.gov.in', port=443) at 0x7fbbe29b3ed0>, 'Connection to herc.gov.in timed out. (connect timeout=15)'))",
-    "Failed to fetch Tamil Nadu ERC: HTTPSConnectionPool(host='www.tnerc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tnerc.gov.in', port=443) at 0x7fbbe276a090>, 'Connection to www.tnerc.gov.in timed out. (connect timeout=15)'))",
-    "Failed to fetch AP ERC: HTTPSConnectionPool(host='www.aperc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aperc.gov.in', port=443) at 0x7fbbe276b750>, 'Connection to www.aperc.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Haryana ERC: HTTPSConnectionPool(host='herc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='herc.gov.in', port=443) at 0x7f12c37c6190>, 'Connection to herc.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Tamil Nadu ERC: HTTPSConnectionPool(host='www.tnerc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tnerc.gov.in', port=443) at 0x7f12c2a3ff10>, 'Connection to www.tnerc.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch AP ERC: HTTPSConnectionPool(host='www.aperc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aperc.gov.in', port=443) at 0x7f12c29fdb10>, 'Connection to www.aperc.gov.in timed out. (connect timeout=15)'))",
     "Failed to fetch Kerala ERC: HTTPSConnectionPool(host='www.kserc.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.kserc.org', port=443): Failed to resolve 'www.kserc.org' ([Errno -2] Name or service not known)\"))",
-    "Failed to fetch AP SIC: HTTPSConnectionPool(host='sic.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='sic.ap.gov.in', port=443): Failed to resolve 'sic.ap.gov.in' ([Errno -3] Temporary failure in name resolution)\"))",
+    "Failed to fetch AP SIC: HTTPSConnectionPool(host='sic.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='sic.ap.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
     "Failed to fetch Telangana SIC: HTTPSConnectionPool(host='sic.telangana.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='sic.telangana.gov.in', port=443): Failed to resolve 'sic.telangana.gov.in' ([Errno -2] Name or service not known)\"))",
     "Failed to fetch Maharashtra SIC: HTTPSConnectionPool(host='mahasic.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='mahasic.gov.in', port=443): Failed to resolve 'mahasic.gov.in' ([Errno -2] Name or service not known)\"))",
     "Failed to fetch Maharashtra Administrative Tribunal: HTTPSConnectionPool(host='sat.maharashtra.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='sat.maharashtra.gov.in', port=443): Failed to resolve 'sat.maharashtra.gov.in' ([Errno -2] Name or service not known)\"))",
-    "Failed to fetch Karnataka Appellate Tribunal: HTTPSConnectionPool(host='kapt.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='kapt.karnataka.gov.in', port=443) at 0x7fbbe29b2210>, 'Connection to kapt.karnataka.gov.in timed out. (connect timeout=15)'))",
+    "Failed to fetch Karnataka Appellate Tribunal: HTTPSConnectionPool(host='kapt.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='kapt.karnataka.gov.in', port=443) at 0x7f12c29ca990>, 'Connection to kapt.karnataka.gov.in timed out. (connect timeout=15)'))",
     "Failed to fetch LiveLaw - Tribunal Vacancy: 410 Client Error: Gone for url: https://www.livelaw.in/tags/tribunal-vacancy"
   ],
   "summary": {
     "active_count": 28,
-    "expired_count": 94,
-    "total_count": 122,
+    "expired_count": 96,
+    "total_count": 124,
     "upcoming_deadlines": [
       {
         "title": "Member (Judicial) Vacancy At Income Tax Appellate Tribunal (ITAT)",
         "source": "LiveLaw",
         "last_date": "2026-12-27",
-        "days_remaining": 5,
+        "days_remaining": 4,
         "url": "https://www.livelaw.in/job-updates/member-judicial-vacancy-at-income-tax-appellate-tribunal-itat-563582"
       },
       {
         "title": "Income Tax Appellate Tribunal (ITAT) online  applications for the post of Member (Judicial) who may be posted at any of the  Benches of the ITAT and carries an All India transfer liability.    Name of",
         "source": "LiveLaw",
         "last_date": "2026-12-27",
-        "days_remaining": 5,
+        "days_remaining": 4,
         "url": "https://www.livelaw.in/job-updates/member-judicial-vacancy-at-income-tax-appellate-tribunal-itat-563582"
       },
       {
         "title": "♦ Detailed Advertisement",
         "source": "CERC",
         "last_date": "2027-01-06",
-        "days_remaining": 15,
+        "days_remaining": 14,
         "url": "https://www.cercind.gov.in/2026/vacancy/TOR-ECO-Dec-2026.pdf"
       },
       {
         "title": "Vacancy Circular regarding application for the post of Member (Law) in Madhya Pradesh Electricity Regulatory Commission (MPERC). [Last date extended till 24/12/2026]",
         "source": "MP ERC",
         "last_date": "2027-01-09",
-        "days_remaining": 18,
+        "days_remaining": 17,
         "url": "https://mperc.in/notices/view/236"
       },
       {
         "title": "Recruitment Notice - Madhya Pradesh Electricity Regulatory Commission (MPERC) invites applications for 02(Two) nos Post of Director on Deputation/Contract Basis [Last date extended upto 31/12/2026]",
         "source": "MP ERC",
         "last_date": "2027-01-09",
-        "days_remaining": 18,
+        "days_remaining": 17,
         "url": "https://mperc.in/notices/view/230"
       },
       {
         "title": "[CLOSED] Special Recruitment Campaign To Fill Backlog Posts Of Scheduled Caste And Scheduled Tribe at MP Electricity Regulatory Commission",
         "source": "MP ERC",
         "last_date": "2027-01-09",
-        "days_remaining": 18,
+        "days_remaining": 17,
         "url": "https://mperc.in/notices/view/177"
       },
       {
         "title": "Vacancy Circular",
         "source": "MP ERC",
         "last_date": "2027-01-09",
-        "days_remaining": 18,
+        "days_remaining": 17,
         "url": "https://mperc.in/uploads/notice/bf1f22d3e84281f9756171a57bc92c37.pdf"
       },
       {
         "title": "Recruitment Notice",
         "source": "MP ERC",
         "last_date": "2027-01-09",
-        "days_remaining": 18,
+        "days_remaining": 17,
         "url": "https://mperc.in/uploads/notice/83ea9ab0be7f1a16344d42a23fa9d944.pdf"
       },
       {
         "title": "SELECTION TO THE POST OF MEMBER, TELECOM DISPUTES SETTLEMENT AND APPELLATE TRIBUNAL-REG",
         "source": "TDSAT",
         "last_date": "2027-01-11",
-        "days_remaining": 20,
+        "days_remaining": 19,
         "url": "https://tdsat.gov.in/../../..//admin/news/uploads/Vacancy Circular English.pdf"
       },
       {
         "title": "VACANCY CIRCULAR DATED 30TH NOVEMBER, 2026 FOR THE POSTS OF REGISTRAR, DIRECTOR, DEPUTY REGISTRAR, ACCOUNTS OFFICER, ADMINISTRATIVE OFFICER, COURT MASTER/PS, ACCOUNTANT, LIBRARIAN, PA/STENOGRAPHER GR.",
         "source": "TDSAT",
         "last_date": "2027-01-11",
-        "days_remaining": 20,
+        "days_remaining": 19,
         "url": "https://tdsat.gov.in/../../..//admin/news/uploads/vacancy circular30112026.pdf"
       }
     ],
